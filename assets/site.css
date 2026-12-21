@@ -193,3 +193,21 @@ fieldset{border:1.5px solid var(--line);border-radius:8px;padding:6px 12px 10px;
 .gbtn span{display:flex;flex-direction:column;align-items:flex-start;line-height:1.2}.gbtn b{font-size:16px}.gbtn small{color:var(--mute);font-size:13px}
 .gbtn i{font-style:normal;font-size:20px;color:#4285F4;transition:transform .15s}
 .gbtn:hover{transform:translateY(-2px);box-shadow:0 8px 22px rgba(66,133,244,.22);border-color:#4285F4}.gbtn:hover i{transform:translateX(4px)}
+
+/* ajustes de fotos y botones */
+.card>a{display:block;overflow:hidden}
+.card .sw{aspect-ratio:4/3;transition:transform .3s}.card:hover .sw{transform:scale(1.04)}
+.prod{grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:48px}
+.big{max-width:480px;border:1.5px solid var(--line)}
+.big .sw{aspect-ratio:1/1}
+@media(max-width:860px){.prod{gap:24px}.big{max-width:420px;margin:0 auto}}
+.card .acts{gap:10px}.card .acts>*{min-height:44px;white-space:nowrap}
+.cta{align-items:center;gap:14px}.cta .btn{min-height:56px;padding-inline:26px}
+.addbox .r{gap:12px}
+#pform .r+.r{margin-top:2px}#pform>.btn.line{width:100%}
+@media(max-width:560px){.addbox .r{grid-template-columns:1fr}.r2{grid-template-columns:1fr}}
+.drawer aside .btn,#qform button{width:100%}
+#cform .btn{width:100%}
+.cartbtn{min-height:44px;padding:8px 16px;gap:10px}
+@media(max-width:560px){.logo{font-size:24px;gap:8px}.logo .mark{width:30px;height:30px}header .wrap{gap:10px}.menu,.cartbtn{min-height:42px;padding:8px 12px}}
+.ml .btn{min-height:50px;padding-inline:24px}
