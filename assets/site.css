@@ -147,9 +147,9 @@ footer .legal a{display:inline}
 .drawer{position:fixed;inset:0;z-index:50;display:none}.drawer.open{display:block}
 .drawer .shade{position:absolute;inset:0;background:#1e0f0899}
 .drawer aside{position:absolute;right:0;top:0;bottom:0;width:min(440px,100%);background:#fff;padding:20px;display:flex;flex-direction:column;gap:14px;overflow:auto;border-left:4px solid var(--rust)}
-.line{display:grid;grid-template-columns:36px 1fr auto;gap:10px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line)}
-.line i{width:36px;height:36px;border-radius:8px;box-shadow:inset 0 0 0 1px #0002}
-.line small{color:var(--mute);display:block}
+#lines .line{display:grid;grid-template-columns:36px 1fr auto;gap:10px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line)}
+#lines .line i{width:36px;height:36px;border-radius:8px;box-shadow:inset 0 0 0 1px #0002}
+#lines .line small{color:var(--mute);display:block}
 .x{background:var(--soft);color:var(--ink);min-height:40px;padding:6px 12px}.x:hover{background:var(--warm)}
 .fab{position:fixed;right:18px;bottom:18px;z-index:30;border-radius:99px;box-shadow:0 6px 20px #0003}
 .toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--dark);color:#fff;padding:10px 18px;border-radius:8px;z-index:60;opacity:0;transition:opacity .2s;pointer-events:none}
@@ -214,3 +214,5 @@ fieldset{border:1.5px solid var(--line);border-radius:8px;padding:6px 12px 10px;
 .col{grid-template-columns:100%;justify-content:stretch}
 .col i{min-width:0}
 .card .acts>*{justify-content:center;text-align:center;display:inline-flex;align-items:center}
+[hidden]{display:none!important}
+.btn{text-align:center}
