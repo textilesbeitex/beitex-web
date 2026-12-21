@@ -213,3 +213,4 @@ fieldset{border:1.5px solid var(--line);border-radius:8px;padding:6px 12px 10px;
 .ml .btn{min-height:50px;padding-inline:24px}
 .col{grid-template-columns:100%;justify-content:stretch}
 .col i{min-width:0}
+.card .acts>*{justify-content:center;text-align:center;display:inline-flex;align-items:center}
