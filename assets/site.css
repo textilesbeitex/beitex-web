@@ -216,3 +216,13 @@ fieldset{border:1.5px solid var(--line);border-radius:8px;padding:6px 12px 10px;
 .card .acts>*{justify-content:center;text-align:center;display:inline-flex;align-items:center}
 [hidden]{display:none!important}
 .btn{text-align:center}
+
+.swipe{display:none;margin:2px 0 6px;color:var(--mute);font-size:13px}
+.cols.need .col i{animation:need .5s 2}
+@keyframes need{50%{box-shadow:0 0 0 3px var(--rust)}}
+@media(max-width:700px){
+ .cols{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;padding:4px 2px 10px;margin-inline:-2px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+ .cols::-webkit-scrollbar{display:none}
+ .cols .col{flex:0 0 84px;width:84px;scroll-snap-align:start}
+ .swipe{display:block}
+}
