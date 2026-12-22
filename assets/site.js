@@ -27,8 +27,9 @@ document.addEventListener('change',function(e){if(e.target.name==='requiere_envi
 document.addEventListener('submit',function(e){var f=e.target;
  if(f.id==='hs'){if(cat){e.preventDefault();$('q').value=$('hq').value;filterCat('all')}return}
  e.preventDefault();
- if(f.id==='pform'){var col=document.querySelector('.col[aria-pressed=true]');add(f.dataset.n,f.dataset.unit,col&&col.dataset.col,$('pPres').value,$('pQty').value)}
+ if(f.id==='pform'){var col=document.querySelector('.col[aria-pressed=true]');if(!col){toast('Elige un color para agregarla a tu cotización');var cs=$('cols');if(cs){cs.classList.add('need');setTimeout(function(){cs.classList.remove('need')},1600);$('colores').scrollIntoView({behavior:'smooth',block:'center'})}return}add(f.dataset.n,f.dataset.unit,col.dataset.col,$('pPres').value,$('pQty').value)}
  if(f.id==='qform'){if(!cart.length){toast('Agrega al menos una tela a tu cotización');return}
+  if(cart.some(function(l){return !l.color||l.color==='Color por elegir'})){toast('Cada tela necesita un color. Quita la que no tiene y agrégala desde su ficha.');return}
   var g=function(n){var el=f.querySelector('[name="'+n+'"]');return el?el.value.trim():''};
   var nombre=g('cn'),correo=g('ce'),tel=g('ct')||'No proporcionado',notas=g('co'),cp=g('cp_envio');
   var fact=(f.querySelector('input[name="factura"]:checked')||{}).value||'No';
