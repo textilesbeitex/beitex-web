@@ -200,7 +200,7 @@ fieldset{border:1.5px solid var(--line);border-radius:8px;padding:6px 12px 10px;
 .prod{grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:48px}
 .big{max-width:480px;border:1.5px solid var(--line)}
 .big .sw{aspect-ratio:1/1}
-@media(max-width:860px){.prod{gap:24px}.big{max-width:420px;margin:0 auto}}
+@media(max-width:860px){.prod{grid-template-columns:minmax(0,1fr);gap:24px}.big{max-width:420px;margin:0 auto}}
 .card .acts{gap:10px}.card .acts>*{min-height:44px;white-space:nowrap}
 .cta{align-items:center;gap:14px}.cta .btn{min-height:56px;padding-inline:26px}
 .addbox .r{gap:12px}
