@@ -249,4 +249,5 @@ fieldset{border:1.5px solid var(--line);border-radius:8px;padding:6px 12px 10px;
 .hero2 .facts div{background:rgba(30,15,8,.45)}
 
 .cattop{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:16px}.cattop .note{margin:0}.sortby{display:flex;align-items:center;gap:8px;font-weight:600;font-size:15px}.sortby select{padding:9px 12px;border:1.5px solid var(--line);border-radius:10px;font:inherit;font-weight:500;background:#fff;color:var(--dark);cursor:pointer}
+.faqwrap{max-width:860px}.faq details:first-child{border-top:1px solid var(--line)}
 /*seo*/.seolinks{font-size:14px;line-height:1.9;margin:22px 0 0;padding-top:18px;border-top:1px solid rgba(255,255,255,.15)}.seolinks a{display:inline!important;margin:0!important}.seochips{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 18px}.seochips .chip{text-decoration:none}/*/seo*/
