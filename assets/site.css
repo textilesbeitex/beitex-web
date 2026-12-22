@@ -247,3 +247,5 @@ fieldset{border:1.5px solid var(--line);border-radius:8px;padding:6px 12px 10px;
 }
 @media(max-width:480px){.hero2 .hcontent{position:relative;background:var(--dark);margin-top:-80px}.hero2 .facts{display:none}}
 .hero2 .facts div{background:rgba(30,15,8,.45)}
+
+.cattop{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:16px}.cattop .note{margin:0}.sortby{display:flex;align-items:center;gap:8px;font-weight:600;font-size:15px}.sortby select{padding:9px 12px;border:1.5px solid var(--line);border-radius:10px;font:inherit;font-weight:500;background:#fff;color:var(--dark);cursor:pointer}
