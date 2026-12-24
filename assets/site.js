@@ -60,3 +60,17 @@ document.querySelectorAll('.yr').forEach(function(y){y.textContent=new Date().ge
 save();
 if(cat){var qs=new URLSearchParams(location.search).get('q');if(qs){$('q').value=qs}var h=location.hash.slice(1);filterCat(document.querySelector('[data-f="'+h+'"]')?h:'all')}
 })();
+(function(){
+if(!('IntersectionObserver' in window)||(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches))return;
+var S='.hcontent>*,.pagehead .wrap>*,section .wrap>*,.grid>*,.ctrack>*,.uses>*,.steps>*,.facts>*,.visit>*,.revs>*,.prod>*,.cols>*,.pbox>*,.specs tr,.cattop,.seochips,footer .cols4>*';
+var c=[].slice.call(document.querySelectorAll(S)).filter(function(e){return !e.closest('.side,header,.drawer')&&!e.matches('.side,script,style,.grid,.ctrack,.carousel,.uses,.steps,.facts,.visit,.revs,.catlay')&&!e.querySelector('.card,.specs')});
+if(!c.length)return;
+c.forEach(function(e){e.classList.add('rv')});
+var io=new IntersectionObserver(function(en){
+  var v=en.filter(function(x){return x.isIntersecting}).map(function(x){return x.target});
+  v.sort(function(a,b){var r=a.getBoundingClientRect(),s=b.getBoundingClientRect();return (r.top-s.top)||(r.left-s.left)});
+  v.forEach(function(e,i){e.style.transitionDelay=Math.min(i*70,420)+'ms';e.classList.add('in');io.unobserve(e);
+    setTimeout(function(){e.style.transitionDelay=''},1200)});
+},{rootMargin:'0px 0px -8% 0px',threshold:.08});
+c.forEach(function(e){io.observe(e)});
+})();
