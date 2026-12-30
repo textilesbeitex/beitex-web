@@ -74,3 +74,6 @@ var io=new IntersectionObserver(function(en){
 },{rootMargin:'0px 0px -8% 0px',threshold:.08});
 c.forEach(function(e){io.observe(e)});
 })();
+
+/* Cuadros de la ficha: llevan al cotizador de la misma tela */
+(function(){document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('.pbox a[data-pres]');if(!a)return;var s=document.getElementById('pPres'),q=document.getElementById('pQty'),t=document.getElementById('colores');if(!t)return;e.preventDefault();if(s)s.selectedIndex=+a.dataset.pres||0;if(q){if(a.dataset.qty)q.value=a.dataset.qty;else if(a.dataset.pres==='1')q.value=1}t.scrollIntoView({behavior:'smooth',block:'center'})})})();
